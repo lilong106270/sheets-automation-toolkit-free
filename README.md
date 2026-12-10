@@ -35,6 +35,10 @@ a table-of-contents generator, row archiving and emailed reports:
 
 **→ https://buy.stripe.com/eVq6oGaA141D7xd0BkbAs05**
 
+## Support
+
+If this tool saves you time, you can support its development on my Ko-fi page: https://ko-fi.com/lilong — the full versions of my tools are listed there too.
+
 ## License
 
 MIT — see `LICENSE`. Use these three scripts anywhere, including at work.
